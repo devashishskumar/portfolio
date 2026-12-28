@@ -1,657 +1,287 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devashish Sanjay Kumar | AI Software Engineer</title>
+  <meta name="description" content="Devashish Sanjay Kumar is an AI software engineer in Boston who builds LLM agents, RAG systems and the cloud services behind them.">
+  <link rel="canonical" href="https://devashishskumar.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Devashish Sanjay Kumar | AI Software Engineer">
+  <meta property="og:description" content="LLM agents, RAG systems and the cloud services behind them.">
+  <meta property="og:url" content="https://devashishskumar.github.io/portfolio/">
+  <meta property="og:image" content="https://devashishskumar.github.io/portfolio/assets/img/headshot.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/icons8-boy-medium-skin-tone-48.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    // Apply a saved theme before the first paint
+    try {
+      const saved = localStorage.getItem('selected-theme')
+      if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-        <!--=============== FAVICON ===============-->
-        <link rel="shortcut icon" href="assets/img/icons8-boy-medium-skin-tone-48.png" type="image/x-icon">
+  <header class="header">
+    <div class="wrap nav">
+      <a href="#home" class="nav__name">Devashish Sanjay Kumar</a>
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav class="nav__menu" id="nav-menu" aria-label="Main">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <button class="nav__theme" id="theme-button" type="button">Dark mode</button>
+      </nav>
+    </div>
+  </header>
 
-        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="hero__role">AI Software Engineer</p>
+          <h1>60,000+ dialysis machines boot through software I work on.</h1>
+          <p class="hero__lead">I've also built chat and voice AI agents supporting thousands of daily interactions, ad tech that matches audiences 78% better, and telecom services with 99.95% uptime.</p>
+          <div class="actions">
+            <a class="button button--main" href="assets/Devashish%20Kumar-Resume.pdf" download="Devashish-Sanjay-Kumar-Resume.pdf">Download resume</a>
+            <a class="button button--outline" href="mailto:devashishsanjaykumar@gmail.com">Email me</a>
+          </div>
+          <p class="hero__links">
+            <a href="https://www.linkedin.com/in/devashishskumar/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/devashishskumar" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.kaggle.com/devashishskumar" target="_blank" rel="noopener">Kaggle</a>
+          </p>
+        </div>
+        <img class="hero__photo" src="assets/img/headshot.jpg" width="1100" height="1100" alt="Portrait of Devashish Sanjay Kumar">
+      </div>
+      <nav class="career" aria-label="Work history">
+        <ol class="wrap">
+          <li><a href="#ovation"><span>Now</span><strong>Ovation Workspaces</strong><span>Healthcare automation</span></a></li>
+          <li><a href="#healthhq"><span>2025 – 2026</span><strong>HealthHQ</strong><span>LLM agents and RAG</span></a></li>
+          <li><a href="#soundwave"><span>2025</span><strong>Soundwave Digital</strong><span>AI agents for ad tech</span></a></li>
+          <li><a href="#comviva"><span>2022 – 2023</span><strong>Comviva</strong><span>Telecom microservices</span></a></li>
+          <li><a href="#develoscope"><span>2021 – 2022</span><strong>Develoscope</strong><span>Full-stack healthcare</span></a></li>
+        </ol>
+      </nav>
+    </section>
 
-        <!--=============== FOOTER ICONS ===============-->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-        
-        <!--=============== SWIPER CSS ===============-->
-        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="assets/css/styles.css">
-
-        
-
-        <title>Devashish Kumar</title>
-    </head>
-    <body>
-        <!--==================== HEADER ====================-->
-        <header class="header" id="header">
-            <nav class="nav container">
-                <a href="#" class="nav__logo">
-                    Devashish Sanjay Kumar
-                </a>
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list grid">
-                        <li class="nav__itemm">
-                            <a href="#home" class="nav__link active-link">
-                                <i class="ri-home-line"></i> Home
-                            </a>
-                        </li>
-                        <li class="nav__itemm">
-                            <a href="#skills" class="nav__link">
-                                <i class="ri-code-line"></i> Skills
-                            </a>
-                        </li>
-                        <li class="nav__itemm">
-                            <a href="#qualification" class="nav__link">
-                                <i class="ri-book-line"></i> Qualifications
-                            </a>
-                        </li>
-                        <li class="nav__itemm">
-                            <a href="#projects" class="nav__link">
-                                <i class="ri-macbook-line"></i> Projects
-                            </a>
-                        </li>
-                        <li class="nav__itemm">
-                            <a href="assets/Devashish Kumar-Resume.pdf" class="nav__link" download="DevashishKumar-Resume" target="_blank">
-                                <i class="ri-file-download-line"></i> Resume
-                            </a>
-                        </li>
-                    </ul>
-
-                    <!-- Close button -->
-                    <div class="nav__close" id="nav-close"> 
-                        <i class="ri-close-line"></i>
-                    </div>
-
-                </div>
-
-                <div class="nav__buttons">
-                    <!-- Theme change button -->
-                    <i class="fas fa-moon change-theme" id="theme-button"></i>
-
-                    <!-- Toggle button -->
-                    <div class="nav__toggle" id="nav-toggle">
-                        <i class="fas fa-bars"></i>
-                    </div>
-                </div>
-            </nav>
-        </header>
-
-        <!--==================== MAIN ====================-->
-        <main class="main">
-            <!--==================== HOME ====================-->
-            <section class="home section" id="home">
-                <div class="home__container container grid section__border">
-                    <div class="home__data grid">
-                        <h1 class="home__title">
-                            Hi, I'm Devashish <br>
-                            <span class="pronunciation">(read as: de-va-shish)</span><br>
-                            
-                        </h1>
-                        <div class="home__blob grid">
-                            <div class="home__perfil">
-                                <img src="assets/img/devashish1.jpeg" alt="home perfil">
-                            </div>
-                            <img src="assets/img/shape-wawes.svg" alt="" class="home__shape-wawes">
-                            <img src="assets/img/shape-circle.svg" alt="" class="home__shape-circle">
-                        </div>
-                        <ul class="home__social">
-                            <a href="mailto:karanlvm123@gmail.com" class="footer__social-link">
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/in/devashishskumar/" target="_blank" class="footer__social-link">
-                                <i class="fab fa-linkedin"></i>
-                            </a>
-                            <a href="https://github.com/devashishskumar" target="_blank" class="footer__social-link">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://www.kaggle.com/devashishskumar" target="_blank" class="footer__social-link">
-                                <i class="fab fa-kaggle"></i>
-                            </a>
-                        </ul>
-                    </div>
-                    <!--==================== HOME INFO 1 ====================-->
-                    <div class="home__info">
-                        <div>
-                            <h3 class="home__info-title">
-                                ABOUT ME
-                            </h3>
-                            <p class="home__info-description">
-                                As a software engineer and Master’s student in Computer Science at the University of Texas at Arlington, I am passionate about Artificial Intelligence, Cloud Computing, and Software Development. I specialize in building secure, scalable, and efficient systems, leveraging my experience in backend development, microservices, and automation. I love collaborating on cutting-edge projects, pushing technological boundaries, and transforming ideas into impactful solutions.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!--==================== HOME INFO 2 ====================-->
-                    <div class="home__info">
-                        <div>
-                            <h3 class="home__info-title">
-                                GRADUATED IN
-                            </h3>
-                            <p class="home__info-number">
-                                May 2025
-                            </p>
-                        </div>
-                        <div>
-                            <h3 class="home__info-title">
-                                COMPLETED PROJECTS
-                            </h3>
-                            <p class="home__info-number">
-                                10+
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-            <!--==================== SKILLS ====================-->
-            <section class="skills section" id="skills">
-                <h2 class="section__title">
-                    Skills
-                </h2>
-                <span class="section__subtitle">
-                    My top skills
-                </span>
-                <div class="skills__container container grid section__border">
-                    <!--==================== SKILLS 1 ====================-->
-                    <div class="skills__content">
-                        <h3 class="skills__title">
-                            <i class="ri-braces-line"></i> Programming & Development Tools
-                        </h3>
-                        <div class="skills__info">
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets\img\icons8-python-100.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Python
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Advanced
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/icons8-java.svg " alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Java
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Advanced
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/typescript-50.png " alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    TypeScript
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Advanced
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/icons8-android-studio-100.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Android
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                            
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/icons8-google-firebase-console-120.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Firebase
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/php.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    PHP
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/postgresql.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    PostgreSQL
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Advanced
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets\img\mysql.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    MySQL
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Advanced
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets\img\mongodb.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    MongoDB
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                    <!--==================== SKILLS 2 ====================-->
-                    <div class="skills__content">
-                        <h3 class="skills__title">
-                            <i class="ri-braces-line"></i> Libraries & Frameworks
-                        </h3>
-                        <div class="skills__info">
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/aws-48.png" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    AWS
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/angular.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Angular
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Advanced
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/icons8-react.svg " alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    React
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Advanced
-                                </span>
-                            </div>
-                            
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/docker.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Docker
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/icons8-streamlit.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Streamlit
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/kubernetes.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Kubernetes
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Beginner
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/jenkins.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Jenkins
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Beginner
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/icons8-tensorflow.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Tensorflow
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Intermediate
-                                </span>
-                            </div>
-                            <div class="skills__data">
-                                <div class="skills__blob">
-                                    <img src="assets/img/icons8-hugging-face.svg" alt="skills image">
-                                </div>
-                                <h3 class="skills__name">
-                                    Transformers
-                                </h3>
-                                <span class="skills__subtitle">
-                                    Beginner
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!--==================== QUALIFICATION ====================-->
-            <section class="qualification section" id="qualification">
-                <h2 class="section__title">
-                    Qualifications
-                </h2>
-                <span class="section__subtitle">
-                    Experience and Education
-                </span>
-                <div class="qualification__container container grid section__border">
-                    <!--==================== QUALIFICATION 1 ====================-->
-                    <div class="qualification__content">
-                        <h3 class="qualification__title">
-                            <i class="ri-book-line"></i> Education
-                        </h3>
-                        <div class="qualification__info">
-                            <div>
-                                <h3 class="qualification__name">
-                                    Masters of Science (Computer Science)
-                                </h3>
-                                <span class="qualification__country">
-                                    The University of Texas at Arlington
-                                </span>
-                                <span class="qualification__year">
-                                    2023 - Current
-                                </span>
-                            </div>
-                            <div>
-                                <h3 class="qualification__name">
-                                    Bachelors of Technology (Electronics and Communications)
-                                </h3>
-                                <span class="qualification__country">
-                                    Manipal University Jaipur
-                                </span>
-                                <span class="qualification__year">
-                                    2018 - 2022
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                    <!--==================== QUALIFICATION 2 ====================-->
-                    <div class="qualification__content">
-                        <h3 class="qualification__title">
-                            <i class="ri-building-line"></i> Experience
-                        </h3>
-                        <div class="qualification__info">
-                            <div>
-                                <h3 class="qualification__name">
-                                    Software Engineer
-                                </h3>
-                                <span class="qualification__country">
-                                    Comviva Technologies
-                                </span>
-                                <span class="qualification__year">
-                                    September 2022 - July 2023
-                                </span>
-                            </div>
-                            <div>
-                                <h3 class="qualification__name">
-                                    Junior Software Engineer
-                                </h3>
-                                <span class="qualification__country">
-                                    Develoscope Software Solutions
-                                </span>
-                                <span class="qualification__year">
-                                    September 2021 – July 2022
-                                </span>
-                            </div>
-                            <div>
-                                <h3 class="qualification__name">
-                                    Business Analyst Intern
-                                </h3>
-                                <span class="qualification__country">
-                                    Pentagraph Partners
-                                </span>
-                                <span class="qualification__year">
-                                    May 2020 – July 2020
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <img src="assets/img/shape-circle.svg" alt="qualification image" class="qualification__img">
-            </section>
-
-            <!--==================== ACHIEVEMENTS ====================-->
-
-            
-            <!--==================== PROJECTS ====================-->
-            <section class="projects section" id="projects">
-                <h2 class="section__title">
-                    Projects
-                </h2>
-                <span class="section__subtitle">
-                    <!--Add subtitle if you want to here-->
-                </span>
-                <div class="container section__border">
-                    <div class="projects__container swiper">
-                        <div class="swiper-wrapper">
-                            <!--==================== PROJECT 1 ====================-->
-                            <div class="projects__content swiper-slide">
-                                <img src="assets/img/project1.jpg" alt="projects image" class="projects__img">
-                                <div>
-                                    <span class="projects__subtitle">
-                                    Langraph and LLMs
-                                    </span>
-                                    <h1 class="projects__title">
-                                        Car Buyer AI Agent
-                                    </h1>
-                                    <a href="https://github.com/devashishskumar/Car_Buyer_AI_Agent" class="projects__button">
-                                        Github <i class="ri-arrow-right-line"></i>
-                                    </a>
-                                </div>
-                            </div>
-                            <!--==================== PROJECT 2 ====================-->
-                            <div class="projects__content swiper-slide">
-                                <img src="assets/img/project3.jpg" alt="projects image" class="projects__img">
-                                <div>
-                                    <span class="projects__subtitle">
-                                        Gemini, Streamlit
-                                    </span>
-                                    <h1 class="projects__title">
-                                        Breifly
-                                    </h1>
-                                    <a href="https://github.com/devashishskumar/Briefly" class="projects__button">
-                                        Github <i class="ri-arrow-right-line"></i>
-                                    </a>
-                                </div>
-                            </div>
-                            <!--==================== PROJECT 3 ====================-->
-                            <div class="projects__content swiper-slide">
-                                <img src="assets/img/project3.jpg" alt="projects image" class="projects__img">
-                                <div>
-                                    <span class="projects__subtitle">
-                                        AI Agent, Machine Learning
-                                    </span>
-                                    <h1 class="projects__title">
-                                        Disaster Management System
-                                    </h1>
-                                    <a href="https://github.com/devashishskumar/Weather_Disaster_Management_AI_Agent" class="projects__button">
-                                        Github <i class="ri-arrow-right-line"></i>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="projects__content swiper-slide">
-                                <img src="assets/img/project1.jpg" alt="projects image" class="projects__img">
-                                <div>
-                                    <span class="projects__subtitle">
-                                        Machine Learning, Transformers, LSTMs
-                                    </span>
-                                    <h1 class="projects__title">
-                                        Sentiment Analysis on IMDB Reviews
-                                    </h1>
-                                    <a href="https://github.com/karanlvm/Sentiment-Analysis-on-IMDB" class="projects__button">
-                                        Github <i class="ri-arrow-right-line"></i>
-                                    </a>
-                                    <!-- <a href="https://github.com/karanlvm/Sentiment-Analysis-on-IMDB/blob/main/Machine%20Learning%20Paper.pdfhttps://github.com/karanlvm/Sentiment-Analysis-on-IMDB/blob/main/Machine%20Learning%20Paper.pdf" class="projects__button">
-                                        Paper <i class="ri-arrow-right-line"></i>
-                                    </a> -->
-                                </div>
-                            </div>
-                            <div class="projects__content swiper-slide">
-                                <img src="assets/img/project2.jpg" alt="projects image" class="projects__img">
-                                <div>
-                                    <span class="projects__subtitle">
-                                        Android, Kotlin, Firebase
-                                    </span>
-                                    <h1 class="projects__title">
-                                        StockWiz-StockAnalyzerApp
-                                    </h1>
-                                    <a href="https://github.com/devashishskumar/StockWiz-StockAnalyzerApp" class="projects__button">
-                                        Github <i class="ri-arrow-right-line"></i>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="projects__content swiper-slide">
-                                <img src="assets/img/project3.jpg" alt="projects image" class="projects__img">
-                                <div>
-                                    <span class="projects__subtitle">
-                                        AWS(VPC, RDS, EFS, EC2, ALB)
-                                    </span>
-                                    <h1 class="projects__title">
-                                        Highly Available AWS WebAPP
-                                    </h1>
-                                    <a href="https://github.com/devashishskumar/AWS-Highly-Available-Wordpress-Web-Application" class="projects__button">
-                                        Github <i class="ri-arrow-right-line"></i>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="projects__content swiper-slide">
-                                <img src="assets/img/project3.jpg" alt="projects image" class="projects__img">
-                                <div>
-                                    <span class="projects__subtitle">
-                                        MERN Stack
-                                    </span>
-                                    <h1 class="projects__title">
-                                        Library Management System
-                                    </h1>
-                                    <a href="https://github.com/devashishskumar/Library-Management-System" class="projects__button">
-                                        Github <i class="ri-arrow-right-line"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Swiper arrows -->
-                        <div class="swiper-button-next">
-                            <i class="ri-arrow-right-s-line"></i>
-                        </div>
-                        <div class="swiper-button-prev">
-                            <i class="ri-arrow-left-s-line"></i>
-                        </div>
-                        <!-- Swiper pagination -->
-                        <div class="swiper-pagination"></div>
-                    </div>
-                </div>
-            </section>
-
-            <!--==================== TESTIMONIAL ====================-->
-            <!-- <section class="testimonial section"></section> -->
-
-            <!--==================== CONTACT ====================-->
-        </main>
-
-        <!--==================== FOOTER ====================-->
-        <footer class="footer">
-            <div class="footer__container container">
-                <h1 class="footer__title">
-                    Devashish Sanjay Kumar
-                </h1>
-                <p>
-                    devashishsanjaykumar@gmail.com
-                </p>
-                <ul class="footer__list">
-                    <li>
-                        <a href="#home" class="footer__link">Home</a>
-                    </li>
-                    <li>
-                        <a href="#skills" class="footer__link">Skills</a>
-                    </li>
-                    <li>
-                        <a href="#projects" class="footer__link">Projects</a>
-                    </li>
-                </ul>
-                <ul class="footer__social">
-                    <a href="mailto:devashishsanjaykumar@gmail.com" class="footer__social-link">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/devashishskumar/" target="_blank" class="footer__social-link">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.github.com/devashishskumar" target="_blank" class="footer__social-link">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.kaggle.com/devashishskumar" target="_blank" class="footer__social-link">
-                        <i class="fab fa-kaggle"></i>
-                    </a>
-                </ul>
-                <span class="footer__copy">
-                    &#169; Copyright Devashish. All rights reserved.
-                </span>
+    <section class="section" id="experience">
+      <div class="wrap">
+        <h2>Work experience</h2>
+        <ol class="jobs">
+          <li class="job" id="ovation">
+            <div class="job__head">
+              <h3>Ovation Workspaces</h3>
+              <p class="job__role">Software Engineer</p>
+              <p>Client: Fresenius Medical Care</p>
+              <p>Apr 2026 – Present</p>
+              <p>Boston, MA</p>
             </div>
-        </footer>
+            <div class="job__body">
+              <dl class="job__figures">
+                <div><dt>80,000+</dt><dd>devices covered by IT automation</dd></div>
+                <div><dt>30%</dt><dd>fewer manual support tickets</dd></div>
+              </dl>
+              <ul>
+                <li>Rebuilt Chairside Manager, the boot-critical OS orchestrator for 60,000+ dialysis machines, from PHP to Python and React.</li>
+                <li>Kept its multi-server production environment at zero downtime. Machines in 3,000+ US clinics depend on it to boot.</li>
+                <li>Engineered 25+ L1/L2 auto-remediation workflows with ServiceNow and Nexthink.</li>
+                <li>Extended automation to printers and clinic IoT devices, across clinics and corporate offices.</li>
+                <li>Launched Microsoft Teams chatbots that cut resolution time from hours to under 15 minutes.</li>
+              </ul>
+              <p class="stack">Python, React, PHP, Azure, ServiceNow, Nexthink, Microsoft Teams</p>
+            </div>
+          </li>
+          <li class="job" id="healthhq">
+            <div class="job__head">
+              <h3>HealthHQ | Holistic Childhood</h3>
+              <p class="job__role">Software Engineer</p>
+              <p>Oct 2025 – Jan 2026</p>
+              <p>Dallas, TX</p>
+            </div>
+            <div class="job__body">
+              <dl class="job__figures">
+                <div><dt>35%</dt><dd>fewer hallucinations with a RAG data layer</dd></div>
+                <div><dt>25%</dt><dd>more relevant medical insights</dd></div>
+              </dl>
+              <ul>
+                <li>Architected LLM agents on Google ADK with custom intent parsing and combined chat and voice workflows.</li>
+                <li>Designed a RAG vector data layer that grounds LLM responses in medical knowledge.</li>
+                <li>Created an AI insights layer for proactive and reactive medical guidance.</li>
+                <li>Deployed event-driven microservices on Cloud Run, Firestore and Vertex AI, supporting thousands of daily interactions.</li>
+                <li>Developed iOS modules in Swift and halved deployment time with automated CI/CD.</li>
+              </ul>
+              <p class="stack">Google ADK, Vertex AI, Cloud Run, Firestore, Python, Swift</p>
+            </div>
+          </li>
+          <li class="job" id="soundwave">
+            <div class="job__head">
+              <h3>Soundwave Digital</h3>
+              <p class="job__role">Data Science Intern</p>
+              <p>Jul 2025 – Sep 2025</p>
+              <p>Dallas, TX</p>
+            </div>
+            <div class="job__body">
+              <dl class="job__figures">
+                <div><dt>78%</dt><dd>better audience match rates</dd></div>
+                <div><dt>40%</dt><dd>lower data processing latency</dd></div>
+              </dl>
+              <ul>
+                <li>Designed AI agents for the Amplifi audience platform, using behavioral signals and multi-ID resolution.</li>
+                <li>Automated ad data processing with BigQuery, Dataflow and Pub/Sub.</li>
+                <li>Integrated REST APIs that feed real-time programmatic, social and search dashboards.</li>
+                <li>Refined ML segmentation and bidding logic with the Ad Ops and Strategy teams, cutting optimization cycles by 30%.</li>
+              </ul>
+              <p class="stack">GCP, Python, SQL, PyTorch, TensorFlow, Looker Studio</p>
+            </div>
+          </li>
+          <li class="job" id="comviva">
+            <div class="job__head">
+              <h3>Comviva Technologies</h3>
+              <p class="job__role">Software Engineer</p>
+              <p>Sep 2022 – Jul 2023</p>
+              <p>Pune, India</p>
+            </div>
+            <div class="job__body">
+              <dl class="job__figures">
+                <div><dt>99.95%</dt><dd>uptime on order microservices</dd></div>
+                <div><dt>40%</dt><dd>higher order throughput</dd></div>
+              </dl>
+              <ul>
+                <li>Built Java, Axon and Node.js microservices for the Bluemarble Order Management System.</li>
+                <li>Reduced order fulfillment time by 15%.</li>
+                <li>Led the AngularJS to React migration, cutting page load time by 35%.</li>
+              </ul>
+              <p class="stack">Java, Axon, Node.js, MongoDB, React, Gradle, Jenkins</p>
+            </div>
+          </li>
+          <li class="job" id="develoscope">
+            <div class="job__head">
+              <h3>Develoscope Software Solutions</h3>
+              <p class="job__role">Junior Software Engineer</p>
+              <p>Sep 2021 – Jul 2022</p>
+              <p>Pune, India</p>
+            </div>
+            <div class="job__body">
+              <dl class="job__figures">
+                <div><dt>25%</dt><dd>faster PostgreSQL queries</dd></div>
+              </dl>
+              <ul>
+                <li>Developed the front end of an in-patient management system, with reusable Django APIs and Node.js middleware.</li>
+                <li>Tuned the PostgreSQL database with advanced indexing and query optimization.</li>
+              </ul>
+              <p class="stack">Vue.js (Nuxt), Django, Node.js, PostgreSQL</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
 
+    <section class="section section--tint" id="projects">
+      <div class="wrap">
+        <h2>AI projects</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>Car Buyer AI Agent</h3>
+            <p>Asks what you need in a car, sets the search filters, then collects and compares AutoTrader listings.</p>
+            <ol class="flow" aria-label="How it works"><li>Ask needs</li><li>Set filters</li><li>Collect listings</li><li>Compare</li></ol>
+            <p class="stack">LangGraph, OpenAI, Playwright, Gradio</p>
+            <a href="https://github.com/devashishskumar/Car_Buyer_AI_Agent" target="_blank" rel="noopener" aria-label="View Car Buyer AI Agent on GitHub">View on GitHub</a>
+          </article>
+          <article class="project">
+            <h3>Weather Crisis Response Agent</h3>
+            <p>Reads live weather data, rates the severity of a threat and drafts a response plan that a person checks before alerts go out.</p>
+            <ol class="flow" aria-label="How it works"><li>Read weather</li><li>Rate severity</li><li>Draft plan</li><li>Human check</li></ol>
+            <p class="stack">LangGraph, LangChain, Python</p>
+            <a href="https://github.com/devashishskumar/Weather_Disaster_Management_AI_Agent" target="_blank" rel="noopener" aria-label="View Weather Crisis Response Agent on GitHub">View on GitHub</a>
+          </article>
+          <article class="project">
+            <h3>Semantic Movie Search</h3>
+            <p>Finds films from a plain-language description by comparing meaning instead of keywords, across 1,000 top IMDB titles.</p>
+            <ol class="flow" aria-label="How it works"><li>Describe film</li><li>Embed text</li><li>Search</li><li>Rank matches</li></ol>
+            <p class="stack">Sentence Transformers, FAISS, Streamlit</p>
+            <a href="https://github.com/devashishskumar/Semantic-Search" target="_blank" rel="noopener" aria-label="View Semantic Movie Search on GitHub">View on GitHub</a>
+          </article>
+          <article class="project">
+            <h3>Briefly</h3>
+            <p>Summarizes news articles for people short on reading time. Built with a team at HackUTA 6.</p>
+            <ol class="flow" aria-label="How it works"><li>Load articles</li><li>Summarize</li><li>Read</li></ol>
+            <p class="stack">Gemini, Streamlit, Python</p>
+            <a href="https://github.com/devashishskumar/Briefly" target="_blank" rel="noopener" aria-label="View Briefly on GitHub">View on GitHub</a>
+          </article>
+        </div>
+        <h3 class="more__title">More software projects</h3>
+        <ul class="more">
+          <li><a href="https://github.com/devashishskumar/StockWiz-StockAnalyzerApp" target="_blank" rel="noopener">StockWiz</a><span>Android app for stock search, price charts and market news</span><span class="stack">Kotlin, Firebase, Retrofit</span></li>
+          <li><a href="https://github.com/devashishskumar/AWS-Highly-Available-Wordpress-Web-Application" target="_blank" rel="noopener">Highly available WordPress on AWS</a><span>Load-balanced, auto-scaling, multi-AZ deployment</span><span class="stack">VPC, EC2, RDS, EFS, ALB</span></li>
+          <li><a href="https://github.com/devashishskumar/Library-Management-System" target="_blank" rel="noopener">Library Management System</a><span>Book requests, returns, fines and recommendations</span><span class="stack">MongoDB, Express, React, Node.js</span></li>
+        </ul>
+      </div>
+    </section>
 
-        <!--========== SCROLL UP ==========-->
-        <a href="#" class="scrollup" id="scroll-up">
-            <i class="ri-arrow-up-line"></i>
-        </a>
+    <section class="section" id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>AI and ML</dt><dd>LLMs, RAG, AI agents, TensorFlow, PyTorch, Scikit-learn, NumPy, Pandas, Apache Spark</dd></div>
+          <div><dt>Languages</dt><dd>Python, Java, JavaScript, TypeScript, Swift, Kotlin, C#</dd></div>
+          <div><dt>Cloud and DevOps</dt><dd>Azure, GCP (Cloud Run, Vertex AI), AWS (EC2, S3, Lambda, RDS, SQS), Docker, Kubernetes, Terraform</dd></div>
+          <div><dt>Backend</dt><dd>Express.js, Django, Spring Boot, .NET Core, PHP, REST APIs, event-driven microservices</dd></div>
+          <div><dt>Frontend</dt><dd>React, Angular, Vue.js (Nuxt)</dd></div>
+          <div><dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, DynamoDB, vector databases, GraphQL</dd></div>
+          <div><dt>IT automation</dt><dd>ServiceNow incident automation, Nexthink remote actions, Microsoft Teams chatbots</dd></div>
+          <div><dt>Tools</dt><dd>GitHub Actions, Cloud Build, Jenkins, SonarQube, Gradle, Jira, Confluence</dd></div>
+        </dl>
+      </div>
+    </section>
 
-        <!--=============== SCROLLREVEAL ===============-->
-        <script src="assets/js/scrollreveal.min.js"></script>
+    <section class="section section--tint" id="education">
+      <div class="wrap">
+        <h2>Education</h2>
+        <div class="education">
+          <div>
+            <h3>MS in Computer Science</h3>
+            <p>The University of Texas at Arlington</p>
+            <p class="stack">Aug 2023 – May 2025</p>
+          </div>
+          <div>
+            <h3>B.Tech in Electronics and Communications</h3>
+            <p>Manipal University Jaipur</p>
+            <p class="stack">Jul 2018 – May 2022</p>
+          </div>
+          <div>
+            <h3>Award and certifications</h3>
+            <p>ICICI Bank Scholarship (INR 10 lakhs, about $13,500) from a nationwide financial analytics competition</p>
+            <p>Docker Essentials</p>
+            <p>AWS Solutions Architect (in progress)</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <!--=============== SWIPER JS ===============-->
-        <script src="assets/js/swiper-bundle.min.js"></script>
-        
-        <!--=============== EMAIL JS ===============-->
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let's build something useful</h2>
+        <p>I'm happy to talk about AI agents, RAG and applied AI engineering.</p>
+        <a class="contact__email" href="mailto:devashishsanjaykumar@gmail.com">devashishsanjaykumar@gmail.com</a>
+        <p class="hero__links">
+          <a href="https://www.linkedin.com/in/devashishskumar/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/devashishskumar" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.kaggle.com/devashishskumar" target="_blank" rel="noopener">Kaggle</a>
+        </p>
+        <p class="contact__copy">&copy; <span id="year">2026</span> Devashish Sanjay Kumar</p>
+      </div>
+    </section>
+  </main>
 
-        <!--=============== MAIN JS ===============-->
-        <script src="assets/js/main.js"></script>
-    </body>
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
